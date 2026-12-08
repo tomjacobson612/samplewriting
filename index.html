@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade Binder help articles (writing samples)</title>
+<meta name="description" content="Help articles and an FAQ written for Trade Binder, a small Pokémon card tracking web app. Writing samples by Tom Jacobson.">
+<style>
+:root{--bg:#fafbfc;--ink:#1d2733;--muted:#55616e;--rule:#d9dee3;--accent:#0b6e6e;--chip:#e9eef2;--todo:#fff2a8}
+@media (prefers-color-scheme:dark){:root{--bg:#161b21;--ink:#e6ebf0;--muted:#9aa7b4;--rule:#2d3640;--accent:#5cc4c4;--chip:#222a33;--todo:#5a4f12}}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 .5rem}
+h2{font-size:1.5rem;line-height:1.25;margin:0 0 .5rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .3rem}
+p,ol,ul{margin:.7rem 0}
+a{color:var(--accent);text-underline-offset:.15em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.note{color:var(--muted);max-width:38rem}
+nav ul{list-style:none;padding:0;margin:1.5rem 0 0;border-left:3px solid var(--accent)}
+nav li{padding:.25rem 0 .25rem 1rem}
+article{margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--rule)}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 1.2rem}
+.meta span{display:block}
+.tag{display:inline-block;background:var(--chip);border-radius:4px;padding:0 .45rem;margin:0 .2rem .2rem 0;font-size:.88rem}
+ol li{margin:.5rem 0;padding-left:.2rem}
+mark{background:var(--todo);color:inherit;padding:0 .2rem;border-radius:2px}
+dt{font-weight:650;margin-top:1.4rem}
+dd{margin:.25rem 0 0}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Trade Binder help articles</h1>
+<p class="note">Writing samples by Tom Jacobson. Trade Binder is a small web app I built for tracking Pokémon cards. It's a personal project, so there's no support team behind these articles, but I wrote them the way I would for a real help center.</p>
+<nav aria-label="Articles">
+<ul>
+<li><a href="#add-to-collection">Add a card to your collection</a></li>
+<li><a href="#add-to-wishlist">Add a card to your wishlist</a></li>
+<li><a href="#no-results">Search returns no results</a></li>
+<li><a href="#account-faq">Account and saving questions</a></li>
+</ul>
+</nav>
+</header>
+
+<article id="add-to-collection">
+<h2>Add a card to your collection</h2>
+<p class="meta"><span>Search for a Pokémon card and add the version you own to your collection.</span>
+<span>Tags: <span class="tag">pokemon</span><span class="tag">trading cards</span><span class="tag">collection</span><span class="tag">add card</span><span class="tag">search</span></span>
+<span>Related: <a href="#add-to-wishlist">Add a card to your wishlist</a>, <a href="#no-results">Search returns no results</a>, <a href="#account-faq">Account and saving questions</a></span></p>
+<p>There's no limit to how many cards you can add, but your collection should match the cards you actually own.</p>
+<h3>Before you start</h3>
+<p>You don't need an account to add cards, but your collection is only saved across sessions if you're signed in. See <a href="#account-faq">Do I need an account?</a> Search covers Pokémon from Generations 1 to 7.</p>
+<h3>Steps</h3>
+<ol>
+<li>Select <strong>Add Card</strong> from the menu bar at the top of the screen.</li>
+<li>Enter the name of the Pokémon on the card. A list of all cards matching that name appears.</li>
+<li>Find the version you own. Look at the card photo, or check the set and card number shown under the picture.</li>
+<li>Select that version, then select <strong>Add to collection</strong>.</li>
+</ol>
+<p>The card now appears in your collection.</p>
+<h3>Adding another copy</h3>
+<p>To add more copies, repeat the steps above. You can also open your collection and change the count for that card.</p>
+<h3>If something goes wrong</h3>
+<p><strong>Nothing appears after you search.</strong> See <a href="#no-results">Search returns no results</a>.</p>
+</article>
+
+<article id="add-to-wishlist">
+<h2>Add a card to your wishlist</h2>
+<p class="meta"><span>Save cards you want to a wishlist that's separate from your collection.</span>
+<span>Tags: <span class="tag">pokemon</span><span class="tag">trading cards</span><span class="tag">wishlist</span><span class="tag">add card</span></span>
+<span>Related: <a href="#add-to-collection">Add a card to your collection</a>, <a href="#no-results">Search returns no results</a>, <a href="#account-faq">Account and saving questions</a></span></p>
+<p>Your wishlist is a separate list for cards you don't own yet. Adding a card to your wishlist doesn't add it to your collection. The wishlist doesn't have a count, so each card appears once.</p>
+<h3>Before you start</h3>
+<p>You don't need an account to add cards, but your wishlist is only saved across sessions if you're signed in. See <a href="#account-faq">Do I need an account?</a> Search covers Pokémon from Generations 1 to 7.</p>
+<h3>Steps</h3>
+<ol>
+<li>Select <strong>Wishlist</strong> from the menu bar at the top of the screen.</li>
+<li>Enter the name of the Pokémon on the card. A list of all cards matching that name appears.</li>
+<li>Find the version you want. Look at the card photo, or check the set and card number shown under the picture.</li>
+<li>Select that version, then select <strong>Add to wishlist</strong>.</li>
+</ol>
+<p>The card now appears in your wishlist.</p>
+</article>
+
+<article id="no-results">
+<h2>Search returns no results</h2>
+<p class="meta"><span>What to check when a card search shows no results.</span>
+<span>Tags: <span class="tag">pokemon</span><span class="tag">trading cards</span><span class="tag">search</span><span class="tag">troubleshooting</span></span>
+<span>Related: <a href="#add-to-collection">Add a card to your collection</a>, <a href="#add-to-wishlist">Add a card to your wishlist</a></span></p>
+<h3>What you'll see</h3>
+<p>You enter a Pokémon's name on the Add Card or Wishlist screen and no cards appear.</p>
+<h3>Why it happens</h3>
+<p>Search looks up every card that matches the name you typed. If nothing matches, nothing appears. Capital letters don't matter, but even a small spelling mistake can cause this. Pokémon from Generation 8 and later aren't included.</p>
+<h3>How to fix it</h3>
+<ol>
+<li>Check the generation. Search covers Pokémon from Generations 1 to 7.</li>
+<li>Check the spelling of the Pokémon's name. Names with punctuation are easy to get wrong, like Farfetch'd and Mr. Mime (note the period).</li>
+<li>Compare what you typed with the official spelling of the name.</li>
+</ol>
+</article>
+
+<article id="account-faq">
+<h2>Account and saving questions</h2>
+<p class="meta"><span>Tags: <span class="tag">account</span><span class="tag">saving</span><span class="tag">collection</span><span class="tag">wishlist</span></span></p>
+<dl>
+<dt>Do I need an account?</dt>
+<dd>No. You can add cards to your collection and wishlist without one, but nothing is saved between sessions unless you're signed in. If you want to keep your cards, sign in before you start adding them.</dd>
+<dt>What's the difference between my collection and my wishlist?</dt>
+<dd>Your collection is the cards you own. Your wishlist is cards you'd like to own. You can have more than one copy of a card in your collection, but your wishlist only holds one copy of each card.</dd>
+</dl>
+</article>
+
+<footer>Written by Tom Jacobson. <a href="https://www.linkedin.com/in/tom-jacobson-396885141">LinkedIn</a></footer>
+</main>
+</body>
+</html>
